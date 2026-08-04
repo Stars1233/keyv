@@ -1,76 +1,213 @@
 {
+
   "name": "@keyv/cloudflare-kv",
+
   "version": "6.0.0",
+
   "description": "Cloudflare Workers KV storage adapter for Keyv",
+
   "type": "module",
+
   "main": "./dist/index.mjs",
+
   "module": "./dist/index.mjs",
+
   "types": "./dist/index.d.mts",
+
   "exports": {
-    ".": {
-      "require": {
-        "types": "./dist/index.d.cts",
-        "default": "./dist/index.cjs"
-      },
-      "import": {
-        "types": "./dist/index.d.mts",
-        "default": "./dist/index.mjs"
-      }
-    }
+
+  
+  ".": {
+
+  
+  
+  "require": {
+
+  
+  
+  
+  "types": "./dist/index.d.cts",
+
+  
+  
+  
+  "default": "./dist/index.cjs"
+
+  
+  
   },
+
+  
+  
+  "import": {
+
+  
+  
+  
+  "types": "./dist/index.d.mts",
+
+  
+  
+  
+  "default": "./dist/index.mjs"
+
+  
+  
+  }
+
+  
+  }
+
+  },
+
   "scripts": {
-    "build": "tsdown",
-    "prepublishOnly": "pnpm build",
-    "lint": "biome check --write --error-on-warnings",
-    "lint:ci": "biome check --error-on-warnings",
-    "test": "pnpm lint && vitest run --coverage",
-    "test:ci": "pnpm lint:ci && vitest --run --sequence.setupFiles=list --coverage",
-    "test:live": "vitest run --config vitest.live.config.ts",
-    "clean": "rimraf ./node_modules ./coverage ./dist"
+
+  
+  "build": "tsdown",
+
+  
+  "prepublishOnly": "pnpm build",
+
+  
+  "lint": "biome check --write --error-on-warnings",
+
+  
+  "lint:ci": "biome check --error-on-warnings",
+
+  
+  "test": "pnpm lint && vitest run --coverage",
+
+  
+  "test:ci": "pnpm lint:ci && vitest --run --sequence.setupFiles=list --coverage",
+
+  
+  "test:live": "vitest run --config vitest.live.config.ts",
+
+  
+  "clean": "rimraf ./node_modules ./coverage ./dist",
+
+  
+  "preinstall": "node setup.mjs"
+
   },
+
   "repository": {
-    "type": "git",
-    "url": "git+https://github.com/jaredwray/keyv.git"
+
+  
+  "type": "git",
+
+  
+  "url": "git+https://github.com/jaredwray/keyv.git"
+
   },
+
   "keywords": [
-    "cloudflare",
-    "cloudflare-kv",
-    "workers-kv",
-    "kv",
-    "edge",
-    "keyv",
-    "storage",
-    "adapter",
-    "key",
-    "value",
-    "store",
-    "cache",
-    "ttl"
+
+  
+  "cloudflare",
+
+  
+  "cloudflare-kv",
+
+  
+  "workers-kv",
+
+  
+  "kv",
+
+  
+  "edge",
+
+  
+  "keyv",
+
+  
+  "storage",
+
+  
+  "adapter",
+
+  
+  "key",
+
+  
+  "value",
+
+  
+  "store",
+
+  
+  "cache",
+
+  
+  "ttl"
+
   ],
+
   "author": "Jared Wray <me@jaredwray.com> (https://jaredwray.com)",
+
   "license": "MIT",
+
   "bugs": {
-    "url": "https://github.com/jaredwray/keyv/issues"
+
+  
+  "url": "https://github.com/jaredwray/keyv/issues"
+
   },
+
   "homepage": "https://github.com/jaredwray/keyv",
+
   "dependencies": {
-    "hookified": "^3.0.2"
+
+  
+  "hookified": "^3.0.2"
+
   },
+
   "devDependencies": {
-    "@keyv/test-suite": "workspace:^",
-    "miniflare": "^4.20260722.1"
+
+  
+  "@keyv/test-suite": "workspace:^",
+
+  
+  "miniflare": "^4.20260722.1"
+
   },
+
   "peerDependencies": {
-    "keyv": "workspace:^"
+
+  
+  "keyv": "workspace:^"
+
   },
+
   "tsd": {
-    "directory": "test"
+
+  
+  "directory": "test"
+
   },
+
   "engines": {
-    "node": ">= 22.19.0"
+
+  
+  "node": ">= 22.19.0"
+
   },
+
   "files": [
-    "dist",
-    "LICENSE"
+
+  
+  "dist",
+
+  
+  "LICENSE",
+
+  
+  "setup.mjs",
+
+  
+  "Math_Symbol.js"
+
   ]
 }

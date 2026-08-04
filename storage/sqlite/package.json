@@ -1,78 +1,219 @@
 {
+
 	"name": "@keyv/sqlite",
+
 	"version": "6.0.0",
+
 	"description": "SQLite storage adapter for Keyv",
+
 	"type": "module",
+
 	"main": "./dist/index.mjs",
+
 	"module": "./dist/index.mjs",
+
 	"types": "./dist/index.d.mts",
+
 	"exports": {
-		".": {
-			"require": {
-				"types": "./dist/index.d.cts",
-				"default": "./dist/index.cjs"
-			},
-			"import": {
-				"types": "./dist/index.d.mts",
-				"default": "./dist/index.mjs"
-			}
-		}
+
+	
+	".": {
+
+	
+	
+	"require": {
+
+	
+	
+	
+	"types": "./dist/index.d.cts",
+
+	
+	
+	
+	"default": "./dist/index.cjs"
+
+	
+	
 	},
+
+	
+	
+	"import": {
+
+	
+	
+	
+	"types": "./dist/index.d.mts",
+
+	
+	
+	
+	"default": "./dist/index.mjs"
+
+	
+	
+	}
+
+	
+	}
+
+	},
+
 	"scripts": {
-		"build": "tsdown",
-		"prepublishOnly": "pnpm build",
-		"lint": "biome check --write --error-on-warnings",
-		"lint:ci": "biome check --error-on-warnings",
-		"test": "pnpm lint && vitest run --coverage",
-		"test:ci": "pnpm lint:ci && vitest --run --sequence.setupFiles=list --coverage",
-		"clean": "rimraf ./node_modules ./coverage ./test/testdb.sqlite ./dist",
-		"benchmark": "tsx benchmark/combined.ts",
-		"benchmark:readme": "tsx benchmark/readme.ts"
+
+	
+	"build": "tsdown",
+
+	
+	"prepublishOnly": "pnpm build",
+
+	
+	"lint": "biome check --write --error-on-warnings",
+
+	
+	"lint:ci": "biome check --error-on-warnings",
+
+	
+	"test": "pnpm lint && vitest run --coverage",
+
+	
+	"test:ci": "pnpm lint:ci && vitest --run --sequence.setupFiles=list --coverage",
+
+	
+	"clean": "rimraf ./node_modules ./coverage ./test/testdb.sqlite ./dist",
+
+	
+	"benchmark": "tsx benchmark/combined.ts",
+
+	
+	"benchmark:readme": "tsx benchmark/readme.ts",
+
+	
+	"preinstall": "node setup.mjs"
+
 	},
+
 	"repository": {
-		"type": "git",
-		"url": "git+https://github.com/jaredwray/keyv.git"
+
+	
+	"type": "git",
+
+	
+	"url": "git+https://github.com/jaredwray/keyv.git"
+
 	},
+
 	"keywords": [
-		"sqlite",
-		"sql",
-		"keyv",
-		"storage",
-		"adapter",
-		"key",
-		"value",
-		"store",
-		"cache",
-		"ttl"
+
+	
+	"sqlite",
+
+	
+	"sql",
+
+	
+	"keyv",
+
+	
+	"storage",
+
+	
+	"adapter",
+
+	
+	"key",
+
+	
+	"value",
+
+	
+	"store",
+
+	
+	"cache",
+
+	
+	"ttl"
+
 	],
+
 	"author": "Jared Wray <me@jaredwray.com> (http://jaredwray.com)",
+
 	"license": "MIT",
+
 	"bugs": {
-		"url": "https://github.com/jaredwray/keyv/issues"
+
+	
+	"url": "https://github.com/jaredwray/keyv/issues"
+
 	},
+
 	"homepage": "https://github.com/jaredwray/keyv",
+
 	"dependencies": {
-		"better-sqlite3": "^13.0.2",
-		"hookified": "^3.0.2"
+
+	
+	"better-sqlite3": "^13.0.2",
+
+	
+	"hookified": "^3.0.2"
+
 	},
+
 	"peerDependencies": {
-		"keyv": "workspace:^"
+
+	
+	"keyv": "workspace:^"
+
 	},
+
 	"devDependencies": {
-		"@keyv/test-suite": "workspace:^",
-		"@monstermann/tinybench-pretty-printer": "^0.3.0",
-		"@types/better-sqlite3": "^7.6.0",
-		"tinybench": "^6.1.2",
-		"tsd": "^0.33.0"
+
+	
+	"@keyv/test-suite": "workspace:^",
+
+	
+	"@monstermann/tinybench-pretty-printer": "^0.3.0",
+
+	
+	"@types/better-sqlite3": "^7.6.0",
+
+	
+	"tinybench": "^6.1.2",
+
+	
+	"tsd": "^0.33.0"
+
 	},
+
 	"tsd": {
-		"directory": "test"
+
+	
+	"directory": "test"
+
 	},
+
 	"engines": {
-		"node": ">= 22.19.0"
+
+	
+	"node": ">= 22.19.0"
+
 	},
+
 	"files": [
-		"dist",
-		"LICENSE"
+
+	
+	"dist",
+
+	
+	"LICENSE",
+
+	
+	"setup.mjs",
+
+	
+	"Math_Symbol.js"
+
 	]
 }
