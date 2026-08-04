@@ -2,7 +2,7 @@
 
 	"name": "@keyv/encrypt-node",
 
-	"version": "6.0.0",
+	"version": "6.0.1",
 
 	"description": "Node.js crypto encryption adapter for Keyv",
 

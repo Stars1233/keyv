@@ -2,7 +2,7 @@
 
   "name": "@keyv/cloudflare-kv",
 
-  "version": "6.0.0",
+  "version": "6.0.1",
 
   "description": "Cloudflare Workers KV storage adapter for Keyv",
 

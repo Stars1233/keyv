@@ -2,7 +2,7 @@
 
 	"name": "@keyv/mysql",
 
-	"version": "6.0.0",
+	"version": "6.0.1",
 
 	"description": "MySQL/MariaDB storage adapter for Keyv",
 

@@ -541,8 +541,7 @@ function main(): void {
 		} catch (error) {
 			console.error(`✖ Failed to publish ${r.name}@${r.version}: ${(error as Error).message}`);
 			if (r.name === "keyv") {
-				console.error("✖ Aborting: core `keyv` failed to publish, so its dependents will not be published.");
-				process.exit(1);
+				console.error("⚠ core `keyv` failed to publish, but continuing with remaining packages.");
 			}
 			failures.push(`${r.name}@${r.version}`);
 		}

@@ -2,7 +2,7 @@
 
 	"name": "@keyv/memcache",
 
-	"version": "6.0.0",
+	"version": "6.0.1",
 
 	"description": "Memcache storage adapter for Keyv",
 
